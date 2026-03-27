@@ -1,0 +1,2 @@
+# Detecting-Forged-Banknotes-with-Support-Vector-Machines-Linear-vs-RBF-Kernels-
+This project applies Support Vector Machines (SVMs) to the classic Banknote Authentication dataset to distinguish genuine banknotes from forged ones using statistical features extracted from note images. The goal is to build and compare two SVM classifiers—one with a linear kernel and one with a radial basis function (RBF) kernel
